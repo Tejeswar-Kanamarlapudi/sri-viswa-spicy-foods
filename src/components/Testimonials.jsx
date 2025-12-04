@@ -1,4 +1,5 @@
 // components/Testimonials.jsx - FULL WIDTH VERSION
+import { Link } from 'react-router-dom';
 import './styles/Testimonials.css';
 
 export default function Testimonials() {
@@ -203,12 +204,18 @@ export default function Testimonials() {
           <h2>Join Thousands of Satisfied Customers</h2>
           <p>Experience authentic home-made pickles delivered to your doorstep</p>
           <div className="cta-buttons">
-            <a href="/booking" className="cta-btn primary">
+            {/* <a href="/booking" className="cta-btn primary">
               Order Now
-            </a>
-            <a href="/menu" className="cta-btn secondary">
+            </a> */}
+            <Link to="/booking" className="cta-btn primary">
+              Order Now
+            </Link>
+            {/* <a href="/menu" className="cta-btn secondary">
               View Menu
-            </a>
+            </a> */}
+            <Link to="/menu" className="cta-btn secondary">
+              View Menu
+            </Link>
           </div>
         </div>
       </section>

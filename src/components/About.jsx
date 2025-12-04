@@ -1,5 +1,6 @@
 // components/About.jsx
 import './styles/About.css';
+import aboutImage from '../assets/about.png';
 
 export default function About() {
   return (
@@ -64,7 +65,7 @@ export default function About() {
             {/* Right Column - Image */}
             <div className="about-image">
               <img 
-                src="src\assets\about.png" 
+                src={aboutImage} 
                 alt="Traditional Pickle Making" 
                 className="about-img"
               />

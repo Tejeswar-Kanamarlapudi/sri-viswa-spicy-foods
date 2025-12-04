@@ -1,5 +1,6 @@
 // components/Home.jsx
 import { Link } from 'react-router-dom';
+import bannerImage from '../assets/banner.png';
 import './styles/Home.css';
 
 export default function Home() {
@@ -21,7 +22,7 @@ export default function Home() {
         </div>
         <div className="hero-image">
           <img 
-            src="src/assets/banner.png" 
+            src={bannerImage} 
             alt="Assorted Pickles" 
             className="banner-img"
           />

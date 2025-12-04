@@ -1,4 +1,5 @@
 // components/Contact.jsx - BRAND NEW (Simplified, Clean Structure)
+import { Link } from 'react-router-dom';
 import './styles/Contact.css';
 
 export default function Contact() {
@@ -72,23 +73,34 @@ export default function Contact() {
           <div className="quick-card">
             <h3>📦 Need to Book?</h3>
             <p>Head to our booking page to place your order now!</p>
-            <a href="/booking" className="btn">Book Now</a>
+            {/* <a href="/booking" className="btn">Book Now</a> */}
+            <Link to="/booking" className="btn">
+              Book Now
+            </Link>
           </div>
           <div className="quick-card">
             <h3>🌶️ Browse Menu</h3>
             <p>Check out our full range of pickles and spice powders.</p>
-            <a href="/menu" className="btn">View Menu</a>
+            {/* <a href="/menu" className="btn">View Menu</a> */}
+            <Link to="/menu" className="btn">
+              View Menu
+            </Link>
           </div>
           <div className="quick-card">
             <h3>📖 Our Story</h3>
             <p>Learn about our tradition and commitment to quality.</p>
-            <a href="/about" className="btn">Read Story</a>
+            {/* <a href="/about" className="btn">Read Story</a> */}
+            <Link to="/about" className="btn">
+              Read Story
+            </Link>
           </div>
           <div className="quick-card">
             <h3>⭐ Reviews</h3>
             <p>See what our happy customers are saying!</p>
-            <a href="/testimonials" className="btn">Read Reviews</a>
-            
+            {/* <a href="/testimonials" className="btn">Read Reviews</a> */}
+            <Link to="/testimonials" className="btn">
+              Read Reviews
+            </Link>
           </div>
         </div>
       </section>
