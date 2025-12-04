@@ -64,13 +64,13 @@ export default function About() {
             {/* Right Column - Image */}
             <div className="about-image">
               <img 
-                src="https://i0.wp.com/www.pepperdelight.com/wp-content/uploads/2017/04/pepper-delight-kerala-mango-pickle-1.jpg?resize=1296%2C1767" 
+                src="src\assets\about.png" 
                 alt="Traditional Pickle Making" 
                 className="about-img"
               />
               <div className="about-badge">
                 <div className="badge-content">
-                  <h3>Est. 2020</h3>
+                  <h3>Est. 2024</h3>
                   <p>Tadepalligudem</p>
                   <p>Andhra Pradesh</p>
                 </div>

@@ -45,6 +45,11 @@ export default function Navbar() {
             </Link>
           </li>
           <li className="nav-item">
+            <Link to="/testimonials" className={`nav-links ${isActive('/testimonials')}`} onClick={closeMenu}>
+              Testimonials
+            </Link>
+          </li>
+          <li className="nav-item">
             <Link to="/booking" className={`nav-links nav-links-btn ${isActive('/booking')}`} onClick={closeMenu}>
               Book Now
             </Link>

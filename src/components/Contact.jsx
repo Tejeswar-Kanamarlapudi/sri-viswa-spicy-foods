@@ -87,7 +87,8 @@ export default function Contact() {
           <div className="quick-card">
             <h3>⭐ Reviews</h3>
             <p>See what our happy customers are saying!</p>
-            <a href="/about#testimonials" className="btn">Read Reviews</a>
+            <a href="/testimonials" className="btn">Read Reviews</a>
+            
           </div>
         </div>
       </section>

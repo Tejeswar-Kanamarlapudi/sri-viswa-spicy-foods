@@ -21,7 +21,7 @@ export default function Home() {
         </div>
         <div className="hero-image">
           <img 
-            src="https://cdn-tps.b-cdn.net/wp-content/uploads/2025/01/Traditional-Indian-Pickles.png" 
+            src="src/assets/banner.png" 
             alt="Assorted Pickles" 
             className="banner-img"
           />
