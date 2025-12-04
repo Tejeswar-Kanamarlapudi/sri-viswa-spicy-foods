@@ -77,7 +77,7 @@ export default function Menu() {
       </section>
 
       <section className="menu-content">
-        <div className="container">
+        <div className="full-width">
           {/* Non-Veg Pickles */}
           <MenuCategory title="🍗 Non-Vegetarian Pickles" items={menuData.nonVeg} />
 

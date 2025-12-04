@@ -10,7 +10,7 @@ export default function About() {
       </section>
 
       <section className="about-content">
-        <div className="container">
+        <div className="full-width">
           <div className="about-grid">
             {/* Left Column */}
             <div className="about-text">

@@ -860,6 +860,13 @@
     margin-top: var(--space-12);
     font-size: var(--font-size-base);
   }
+
+  .full-width {
+    width: 100%;
+    padding-right: var(--space-16);
+    padding-left: var(--space-16);
+    /* You may still want padding, but no max-width or auto margins */
+  }
   
   @media (max-width: 768px) {
     .menu-table {
